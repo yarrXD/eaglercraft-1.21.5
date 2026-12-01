@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1067,
+      "minecraft:time_since_rest": 20,
+      "minecraft:walk_one_cm": 1238,
+      "minecraft:total_world_time": 4072,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 1128,
+      "minecraft:walk_on_water_one_cm": 642,
+      "minecraft:damage_taken": 519,
+      "minecraft:play_time": 4072,
+      "minecraft:deaths": 2,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 0
+    },
+    "minecraft:killed_by": {
+      "minecraft:creeper": 1,
+      "minecraft:zombie": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:sand": 16
+    }
+  },
+  "DataVersion": 4903
+}

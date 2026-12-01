@@ -4,5 +4,11 @@
     "name": "L6_",
     "level": 4,
     "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "011c2169-4c14-3255-b340-db128dd69c25",
+    "name": "crawl",
+    "level": 4,
+    "bypassesPlayerLimit": false
   }
 ]

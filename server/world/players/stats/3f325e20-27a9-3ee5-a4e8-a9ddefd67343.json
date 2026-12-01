@@ -1,0 +1,52 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 9412,
+      "minecraft:walk_one_cm": 19948,
+      "minecraft:leave_game": 2,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 197,
+      "minecraft:damage_dealt": 200,
+      "minecraft:play_time": 9412,
+      "minecraft:jump": 135,
+      "minecraft:time_since_death": 9412,
+      "minecraft:sprint_one_cm": 7385,
+      "minecraft:fall_one_cm": 1434,
+      "minecraft:total_world_time": 9412,
+      "minecraft:fly_one_cm": 13032,
+      "minecraft:walk_on_water_one_cm": 3965,
+      "minecraft:crouch_one_cm": 1143,
+      "minecraft:sneak_time": 384,
+      "minecraft:climb_one_cm": 1270
+    },
+    "minecraft:used": {
+      "minecraft:wooden_axe": 7,
+      "minecraft:crafting_table": 1,
+      "minecraft:wooden_sword": 5,
+      "minecraft:oak_planks": 1
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 2,
+      "minecraft:spruce_log": 7,
+      "minecraft:oak_log": 7
+    },
+    "minecraft:picked_up": {
+      "minecraft:spruce_log": 7,
+      "minecraft:oak_log": 7
+    },
+    "minecraft:killed": {
+      "minecraft:spider": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 16,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:oak_planks": 28,
+      "minecraft:wooden_sword": 1,
+      "minecraft:spruce_planks": 28,
+      "minecraft:crafting_table": 1
+    }
+  },
+  "DataVersion": 4903
+}
